@@ -1,0 +1,197 @@
+
+    .tabs {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .tab-btn {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      background: #004e92;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .tab-btn.active,
+    .tab-btn:hover {
+      background: #00c9a7;
+      box-shadow: 0 4px 10px rgba(0, 201, 167, 0.3);
+    }
+
+    .tab-content {
+      display: none;
+      padding: 20px;
+      background: #f9f9f9;
+      border-radius: 8px;
+      color: #000;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    .nft-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      /* width: 30%; */
+      margin: auto;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      position: relative;
+      transition: 0.3s;
+    }
+
+    .nft-image {
+      width: 100%;
+      height: 100%;
+      padding: 10px;
+      object-fit: cover;
+    }
+
+    .nft-info {
+      background: #fff;
+    }
+
+    .text-purple {
+      color: #6c2dff;
+    }
+
+    .nft-footer {
+      padding: 0.1rem;
+      background: transparent;
+    }
+
+    .nft-bid-btn {
+      background: linear-gradient(45deg, #61d0a3, #5592e2);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      font-weight: 600;
+      width: 90%;
+      transition: 0.3s ease-in-out;
+      cursor: pointer;
+    }
+
+    .nft-bid-btn:hover {
+      background: linear-gradient(45deg, #5592e2, #61d0a3);
+      box-shadow: 0 8px 20px rgb(127 210 196);
+      transform: translateY(-2px) scale(1.02);
+    }
+
+    .nft-sell-btn {
+      background: linear-gradient(45deg, #f73563, #f45353);
+
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      font-weight: 600;
+      width: 90%;
+      transition: 0.3s ease-in-out;
+      cursor: pointer;
+    }
+
+    .nft-sell-btn:hover {
+      background: linear-gradient(45deg, #f45353, #f73563);
+      box-shadow: 0 8px 20px rgb(246 59 95);
+      transform: translateY(-2px) scale(1.02);
+    }
+
+    @media (max-width: 480px) {
+      .nft-card {
+        width: 80%;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nft-card {
+        width: 100%;
+      }
+    }
+
+    .draw-card {
+      background: #fff;
+      padding: 15px 20px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      margin-bottom: 20px;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .draw-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .draw-date {
+      color: #ff6600;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .status-won {
+      background: #28c76f;
+      color: white;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .draw-info strong {
+      display: block;
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+
+    .draw-info small {
+      font-size: 13px;
+      color: #888;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .draw-user {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+
+    .draw-id {
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .draw-price span {
+      color: #28c76f;
+      font-weight: bold;
+      margin-left: 5px;
+    }
+.countdown-text {
+  font-weight: bold;
+  color: #ffcc00;
+  margin-left: 5px;
+}
+.nft-bid-btn.disabled {
+  background-color: #444 !important;
+  color: #616060 !important;
+  cursor: not-allowed;
+}
+.card-body {
+    flex: 1 1 auto;
+    padding: 0.1rem 0.2rem !important;
+}

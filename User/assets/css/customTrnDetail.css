@@ -1,0 +1,71 @@
+.circle - color - 8 > div::before {
+        background - color: #ccc;
+    }
+    .header {
+        width: 100 % ;
+        color: #464646!important;
+        position: fixed;
+        top: 0;
+        z-index: 99;
+        position: relative;
+        background: # fff;
+    }
+
+    .header > p {
+        width: 96 % ;
+        margin: 0 2 % ;
+        height: 46 px;
+        line - height: 46 px;
+        text - align: center;
+    }
+    .tabs {
+        width: 100 % ;
+        display: flex;
+    }
+    .tabs li {
+        width: 50 % ;
+        /*color:#ccc;*/
+        color: #fff;
+    }
+    .layui - tab - title.layui - this {
+        color: #0172FE;
+      font-weight: bold;
+      border:none;
+      border-bottom:3px solid # 0172 FE;
+    }
+    .in - item {
+        background - color: #f8f8f8;
+        margin - bottom: 10 px;
+        /*border-radius: 10px;*/
+        background: #d3d6fe;
+    }
+    .itemf {
+        display: flex;
+        text - align: left;
+        font - size: 14 px;
+        padding: 5 px
+    }
+    .itemf span {
+        width: 50 % ;
+        color: #858585;
+}
+.itemf span font {
+  color:# 1 fb25a;
+        margin - left: 10 px;
+    }
+    .main {
+        width: 100 % ;
+        height: 100 % ;
+        position: fixed;
+        top: 0;
+        left: 0;
+        overflow - y: scroll;
+        background: #1fb25a;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+
+    }
+    .layui-tab-content{
+        padding: 10px 0!important;
+    }

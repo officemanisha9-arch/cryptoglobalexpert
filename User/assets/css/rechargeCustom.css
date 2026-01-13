@@ -1,0 +1,68 @@
+.circle-color-8>div::before {
+    background-color: #ccc;
+}
+
+.header {
+    width: 100%;
+    color: #464646 !important;
+    position: fixed;
+    top: 0;
+    z-index: 99;
+    position: relative;
+    background: #fff;
+}
+
+.header>p {
+    width: 96%;
+    margin: 0 2%;
+    height: 46px;
+    line-height: 46px;
+    text-align: center;
+    color: #fff;
+}
+
+.Cash_num[data-v-7d87b156] {
+    box-shadow: 0 0.04rem 0.133333rem 0 rgba(0, 0, 0, 0.15);
+    margin-top: 0.24rem;
+    width: 90%;
+    margin: 10px auto;
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 0.24rem 0.506667rem 0.506667rem;
+}
+
+.save-btn {
+    background: linear-gradient(0deg, #1fb25a, #1fb25a);
+    color: #fff;
+    margin: 12px;
+    height: 40px;
+    border-radius: 25px;
+    text-align: center;
+    line-height: 40px;
+    margin-top: 50px;
+    width: 90%;
+    box-shadow: -1px 5px 15px 0 #ffb6b6;
+}
+
+.main {
+    /* padding: 0.32rem 0.44rem; */
+    background: #f2f2f2;
+    position: fixed;
+    /* padding-top: 1.2rem; */
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    overflow-y: scroll;
+    /*background: #1fb25a;*/
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-size: 100% 100%;
+}
+
+.Cash_num h4[data-v-7d87b156] {
+    font-size: 0.32rem;
+    line-height: 0.72rem;
+    color: red;
+}

@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 3511667 */
+  src: url('iconfont.woff2?t=1657388607236') format('woff2'),
+       url('iconfont.woff?t=1657388607236') format('woff'),
+       url('iconfont.ttf?t=1657388607236') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-icon3:before {
+  content: "\e622";
+}
+
+.icon-svg-:before {
+  content: "\e623";
+}
+
+.icon-set:before {
+  content: "\e62a";
+}
+
+.icon-xiangmu1:before {
+  content: "\e669";
+}
+
+.icon-fenxiang:before {
+  content: "\e619";
+}
+
+.icon-tixian:before {
+  content: "\e649";
+}
+
+.icon-xiugaidingdan:before {
+  content: "\e8f2";
+}
+
+.icon-faqiliaotian:before {
+  content: "\e7da";
+}
+
+.icon-fenxiang1:before {
+  content: "\eb24";
+}
+
+.icon-tixianjilu:before {
+  content: "\e6bb";
+}
+
+.icon-wodetuandui:before {
+  content: "\e6a0";
+}
+
+.icon-send-plane-fill:before {
+  content: "\e7e4";
+}
+
+.icon-Send:before {
+  content: "\e67a";
+}
+
+.icon-wodeqianbao:before {
+  content: "\e7ae";
+}
+

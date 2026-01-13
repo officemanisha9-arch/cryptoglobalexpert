@@ -1,0 +1,118 @@
+.circle-color-8>div::before {
+    background-color: #ccc;
+}
+
+.header {
+    width: 100%;
+    color: #464646 !important;
+    position: fixed;
+    top: 0;
+    z-index: 99;
+    position: relative;
+    background: #fff;
+}
+
+.header>p {
+    width: 96%;
+    margin: 0 2%;
+    height: 60px;
+    line-height: 46px;
+    text-align: center;
+}
+
+/* 通用分页 */
+.pagination-container {
+    line-height: 40px;
+    text-align: right;
+}
+
+.pagination-container>span {
+    color: #666;
+    font-size: 9pt;
+}
+
+.page-tab-container ul li[data-v-5a05e720] {
+    line-height: 0.533333rem;
+    font-size: 0.32rem;
+    margin: 5px;
+    padding: 0.266667rem;
+    background: #FFCC99;
+    border-radius: 0px;
+}
+
+.pagination-container>ul {
+    float: right;
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+}
+
+.pagination-container>ul>li {
+    z-index: 1;
+    display: inline-block;
+}
+
+.pagination-container>ul>li>a,
+.pagination-container>ul>li>span {
+    color: #333;
+    width: 33px;
+    height: 30px;
+    border: 1px solid #dcdcdc;
+    display: inline-block;
+    margin-left: -1px;
+    text-align: center;
+    line-height: 28px;
+}
+
+.pagination-container>ul>li>span {
+    background: #dcdcdc;
+    cursor: default;
+}
+
+.van-tab--active span {
+    color: #ff9a2c;
+}
+
+.circle-color-23>div::before {
+    background-color: #ccc;
+}
+
+.notdata {
+    display: block;
+    text-align: center;
+    padding: 30px;
+}
+
+.main {
+    /*background: #1fb25a;*/
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-size: 100% 100%;
+}
+
+.success,
+.fail {
+
+    right: 2px;
+    float: right;
+    background: #11EE11;
+    border-radius: 5px;
+    padding: 3px;
+    width: 100px;
+    height: 40px;
+    text-align: center;
+    line-height: 30px;
+    font-size: 16px;
+
+}
+
+.success {
+    background: #00CC00;
+    color: #fff;
+}
+
+.fail {
+    background: red;
+    color: #fff;
+}

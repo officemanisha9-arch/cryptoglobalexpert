@@ -1,0 +1,561 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+/* ================= RESET ================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ================= BODY ================= */
+body {
+  font-family: 'Inter', sans-serif;
+  background: #333;
+  color: #dfe6ee;
+  min-height: 100vh;
+  padding-top: 56px; /* header space */
+}
+
+/* ================= LOGIN ================= */
+.login-wrapper {
+  max-width: 400px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border-radius: 16px;
+  padding: 35px 25px;
+  box-shadow: 0 0 40px rgba(0, 255, 204, 0.1);
+  transition: 0.3s;
+}
+
+.login-wrapper:hover {
+  transform: translateY(-2px);
+}
+
+.signin-logo {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.signin-logo img {
+  width: 55%;
+  max-width: 200px;
+  filter: drop-shadow(0 0 10px rgba(0, 255, 204, 0.4));
+}
+
+/* ================= INPUT ================= */
+.form-control {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #00ffcc;
+  box-shadow: 0 0 8px rgba(0,255,204,0.3);
+}
+
+::placeholder {
+  color: #bbb;
+}
+
+/* ================= BUTTON ================= */
+.btn-success {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(90deg,#00ffcc,#00b3ff);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ================= HEADER ================= */
+.app-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 56px;
+  background: linear-gradient(180deg,#444,#333);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+  z-index: 999;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 14px;
+  position: relative;
+}
+
+.goback {
+  position: absolute;
+  left: 14px;
+  color: #fff;
+}
+
+.header-title {
+  margin: auto;
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* ================= TABS ================= */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  background: #004e92;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+  background: #00c9a7;
+}
+
+/* ================= TAB CONTENT ================= */
+.tab-content {
+  display: none;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  color: #000;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* ================= NFT CARD ================= */
+.nft-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.nft-image {
+  width: 100%;
+  padding: 10px;
+}
+
+.nft-footer {
+  padding: 10px;
+  text-align: center;
+}
+
+.nft-bid-btn,
+.nft-sell-btn {
+  width: 90%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+}
+
+.nft-bid-btn {
+  background: linear-gradient(45deg,#61d0a3,#5592e2);
+}
+
+.nft-sell-btn {
+  background: linear-gradient(45deg,#f73563,#f45353);
+}
+
+.nft-bid-btn.disabled {
+  background: #444;
+  color: #888;
+  cursor: not-allowed;
+}
+
+/* ================= DRAW CARD ================= */
+.draw-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.draw-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.status-won {
+  background: #28c76f;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+/* ================= COUNTDOWN ================= */
+.countdown-text {
+  color: #ffcc00;
+  font-weight: bold;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 480px) {
+  .header-title { font-size: 18px; }
+  .login-wrapper { padding: 25px 20px; }
+}
+
+.small, small {
+    font-size: 116% !important;
+}
+div:where(.swal2-icon) {
+    position: relative;
+    box-sizing: content-box;
+    justify-content: center;
+    width: 0.8em;
+    height: 0.8em;
+    margin: 0.1em auto 0.2em;
+    zoom: var(--swal2-icon-zoom);
+    border: .1em solid rgba(0, 0, 0, 0);
+    border-radius: 50%;
+    border-color: #000;
+    font-family: inherit;
+    line-height: 5em;
+    cursor: default;
+    user-select: none;
+}
+div:where(.swal2-icon) .swal2-icon-content {
+    display: flex;
+    align-items: center;
+    font-size: 0.75em;
+}
+div:where(.swal2-container) h2:where(.swal2-title) {
+    position: relative;
+    max-width: 100%;
+    margin: 0;
+    padding: var(--swal2-title-padding);
+    color: inherit;
+    font-size: 0.2em;
+    font-weight: 600;
+    text-align: center;
+    text-transform: none;
+    overflow-wrap: break-word;
+    cursor: initial;
+}
+div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-confirm) {
+    border-radius: var(--swal2-confirm-button-border-radius);
+    background: initial;
+    background-color: var(--swal2-confirm-button-background-color);
+    box-shadow: var(--swal2-confirm-button-box-shadow);
+    color: var(--swal2-confirm-button-color);
+    font-size: 0.13rem;
+}
+\div:where(.swal2-container) button:where(.swal2-styled) {
+    margin: .3125em;
+    padding: .4em 0.4em;
+    transition: var(--swal2-action-button-transition);
+    border: none;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0);
+    font-weight: 500;
+}
+div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-cancel) {
+    border-radius: var(--swal2-cancel-button-border-radius);
+    background: initial;
+    background-color: var(--swal2-cancel-button-background-color);
+    box-shadow: var(--swal2-cancel-button-box-shadow);
+    color: var(--swal2-cancel-button-color);
+    font-size: 0.13em;
+    padding: 9px 27px;
+}
+div:where(.swal2-container) div:where(.swal2-html-container) {
+    z-index: 1;
+    justify-content: center;
+    margin: 0;
+    padding: var(--swal2-html-container-padding);
+    overflow: auto;
+    color: inherit;
+    font-size: 0.2em;
+    font-weight: normal;
+    line-height: normal;
+    text-align: center;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    cursor: initial;
+}
+div:where(.swal2-container) div:where(.swal2-popup) {
+    display: none;
+    position: relative;
+    box-sizing: border-box;
+    grid-template-columns: minmax(0, 100%);
+    width: 9em;
+    max-width: 100%;
+    padding: 19px;
+    border: var(--swal2-border);
+    border-radius: var(--swal2-border-radius);
+    background: var(--swal2-background);
+    color: var(--swal2-color);
+    font-family: inherit;
+    font-size: 1rem;
+    container-name: swal2-popup;
+}
+div:where(.swal2-container).swal2-center>.swal2-popup {
+    grid-column: 2;
+    grid-row: 2;
+    place-self: center center;
+    width: 424px;
+}
+div:where(.swal2-container) div:where(.swal2-actions) {
+    display: flex;
+    z-index: 1;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: var(--swal2-actions-justify-content);
+    width: var(--swal2-actions-width);
+    /* margin: var(--swal2-actions-margin); */
+    padding: var(--swal2-actions-padding);
+    border-radius: var(--swal2-actions-border-radius);
+    background: var(--swal2-actions-background);
+}
+div:where(.swal2-container) div:where(.swal2-actions) {
+    display: flex;
+    z-index: 1;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: var(--swal2-actions-justify-content);
+    width: var(--swal2-actions-width);
+    margin: 0;
+    padding: var(--swal2-actions-padding);
+    border-radius: var(--swal2-actions-border-radius);
+    background: var(--swal2-actions-background);
+}
+.row {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: calc(var(--bs-gutter-y) * -1);
+    margin-right: calc(var(--bs-gutter-x) * -.5);
+    margin-left: calc(var(--bs-gutter-x) * -.5);
+}
+.row>* {
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 50%;
+    padding-right: calc(var(--bs-gutter-x) * .5);
+    padding-left: calc(var(--bs-gutter-x) * .5);
+    margin-top: var(--bs-gutter-y);
+}
+.iconfont {
+    font-family: "iconfont" !important;
+    font-size: 0.2rem;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 780px) {
+
+  /* BODY */
+  body {
+    padding-top: 52px;
+    font-size: 14px;
+  }
+
+  /* HEADER */
+  .app-header {
+    height: 52px;
+  }
+
+  .header-title {
+    font-size: 16px;
+  }
+
+  .goback {
+    font-size: 14px;
+  }
+
+  /* LOGIN */
+  .login-wrapper {
+    max-width: 92%;
+    padding: 22px 16px;
+    border-radius: 12px;
+  }
+
+  .signin-logo img {
+    width: 70%;
+  }
+
+  /* INPUTS */
+  .form-control {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  /* BUTTONS */
+  .btn-success,
+  .nft-bid-btn,
+  .nft-sell-btn {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  /* TABS */
+  .tabs {
+    gap: 6px;
+  }
+
+  .tab-btn {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  /* TAB CONTENT */
+  .tab-content {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  /* NFT CARD */
+  .nft-card {
+    border-radius: 14px;
+  }
+
+  .nft-image {
+    padding: 6px;
+  }
+
+  .nft-footer {
+    padding: 8px;
+  }
+
+  /* DRAW CARD */
+  .draw-card {
+    padding: 12px;
+  }
+
+  .draw-header {
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+  }
+
+  /* COUNTDOWN */
+  .countdown-text {
+    font-size: 13px;
+  }
+
+  /* GRID FIX */
+  .row > * {
+    max-width: 100%;
+  }
+
+  /* ICONS */
+  .iconfont {
+    font-size: 16px;
+  }
+
+  /* SWEETALERT FIX */
+  div:where(.swal2-container).swal2-center > .swal2-popup {
+    width: 90% !important;
+    padding: 14px;
+  }
+
+  div:where(.swal2-container) h2:where(.swal2-title),
+  div:where(.swal2-container) div:where(.swal2-html-container) {
+    font-size: 14px !important;
+  }
+
+  div:where(.swal2-container) button:where(.swal2-styled) {
+    font-size: 14px !important;
+    padding: 8px 14px;
+  }
+}
+/* ================= SWEETALERT CONGRATS FIX ================= */
+.congrats-popup {
+  width: 90% !important;
+  max-width: 360px !important;
+  padding: 20px !important;
+  border-radius: 16px !important;
+  background: linear-gradient(135deg, #1b0030, #33004d, #0d0018) !important;
+  box-shadow: 0 0 30px rgba(187, 0, 255, 0.4) !important;
+}
+
+.congrats-title {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  margin-bottom: 8px !important;
+}
+
+.congrats-text {
+  font-size: 14px !important;
+  color: #e0b3ff !important;
+  line-height: 1.4 !important;
+}
+
+.congrats-icon {
+  font-size: 48px !important;
+}
+
+/* Mobile extra safety */
+@media (max-width: 480px) {
+  .congrats-popup {
+    padding: 16px !important;
+  }
+}
+/* ================= SWEETALERT ERROR FIX ================= */
+.error-popup {
+  width: 90% !important;
+  max-width: 360px !important;
+  padding: 20px !important;
+  border-radius: 16px !important;
+  background: linear-gradient(135deg, #330000, #440000, #220000) !important;
+  box-shadow: 0 0 30px rgba(255, 77, 77, 0.45) !important;
+}
+
+.error-title {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  margin-bottom: 8px !important;
+}
+
+.error-text {
+  font-size: 14px !important;
+  color: #ffb3b3 !important;
+  line-height: 1.4 !important;
+}
+
+.error-icon {
+  font-size: 46px !important;
+}
+
+.error-confirm {
+  padding: 8px 18px !important;
+  font-size: 14px !important;
+  border-radius: 10px !important;
+}
+.mini-chart {
+  width: 140px;
+  min-width: 140px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #000;
+}
